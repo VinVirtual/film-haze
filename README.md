@@ -47,6 +47,8 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 ./check_env.sh
 ```
 
+If `python3 -m venv` fails (some Linux systems leave it out), use [uv](https://docs.astral.sh/uv/): `uv venv .venv && uv pip install --python .venv -r requirements.txt`.
+
 | Needed | Why |
 |---|---|
 | Python 3.10 or newer, numpy, Pillow | the maths and the pictures |
