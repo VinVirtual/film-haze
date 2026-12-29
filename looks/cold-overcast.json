@@ -1,0 +1,12 @@
+{
+  "name": "cold-overcast",
+  "about": "Flat grey air, muted colour, no warm light.",
+  "haze": {"strength": 1, "reach": 0.7, "colour_fallback": "#b4bcc4", "wavelength": 0.2},
+  "height": {"amount": 0.2},
+  "sky": {"amount": 0.8, "horizon": 20},
+  "glow": {"amount": 0.3, "threshold": 0.7, "size": 0.04, "tint": "#eef3ff"},
+  "lens": {"softness": 0.45, "split": 1, "vignette": 0.2},
+  "tone": {"contrast": -0.04, "saturation": 0.78, "lift": 0.02, "roll_off": 0.4},
+  "grain": {"amount": 0.012},
+  "clean": {"deband": 1}
+}

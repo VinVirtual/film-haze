@@ -1,0 +1,13 @@
+{
+  "name": "thick-fog",
+  "about": "Fog that hides the far half of the scene.",
+  "haze": {"strength": 1, "reach": 0.3, "limit": 1},
+  "height": {"amount": 0.3},
+  "light": {"amount": 0.4, "colour": "#fff0dc", "spread": 0.5},
+  "sky": {"amount": 1, "horizon": 45},
+  "glow": {"amount": 0.9, "threshold": 0.45, "size": 0.06},
+  "lens": {"softness": 0.5, "split": 0.8, "vignette": 0.2},
+  "tone": {"contrast": -0.03, "saturation": 0.85, "lift": 0.015, "roll_off": 0.4},
+  "grain": {"amount": 0.012},
+  "clean": {"deband": 1}
+}

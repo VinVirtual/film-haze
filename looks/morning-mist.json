@@ -1,0 +1,13 @@
+{
+  "name": "morning-mist",
+  "about": "Low mist that thins with height, warm toward the sun. A good first try.",
+  "haze": {"strength": 1, "reach": 1.1, "wavelength": 0.4},
+  "height": {"amount": 0.6},
+  "light": {"amount": 0.6, "colour": "#ffd9a8", "spread": 0.72},
+  "sky": {"amount": 0.75, "horizon": 9},
+  "glow": {"amount": 0.55, "threshold": 0.6, "size": 0.035},
+  "lens": {"softness": 0.45, "split": 1.2, "vignette": 0.25},
+  "tone": {"saturation": 0.94, "contrast": 0.08, "lift": 0.006, "roll_off": 0.5},
+  "grain": {"amount": 0.011},
+  "clean": {"deband": 1}
+}

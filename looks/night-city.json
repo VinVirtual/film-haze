@@ -1,0 +1,12 @@
+{
+  "name": "night-city",
+  "about": "Thin night air with wide glow round lamps.",
+  "haze": {"strength": 0.8, "reach": 1.2, "colour_fallback": "#2a3040"},
+  "height": {"amount": 0.5},
+  "sky": {"amount": 0.6, "horizon": 14},
+  "glow": {"amount": 1.1, "threshold": 0.4, "size": 0.04, "tint": "#ffe9cf"},
+  "lens": {"softness": 0.4, "split": 1.6, "vignette": 0.3},
+  "tone": {"contrast": 0.04, "lift": 0.012, "roll_off": 0.6},
+  "grain": {"amount": 0.015, "colour": 0.25},
+  "clean": {"deband": 1}
+}

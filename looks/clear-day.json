@@ -1,0 +1,12 @@
+{
+  "name": "clear-day",
+  "about": "Dry, clean air. Only the far distance goes pale and blue.",
+  "haze": {"strength": 1, "reach": 1.6, "wavelength": 0.9},
+  "light": {"amount": 0.35, "colour": "#fff1da", "spread": 0.6},
+  "sky": {"amount": 0.35, "horizon": 6},
+  "glow": {"amount": 0.3, "threshold": 0.85, "size": 0.02},
+  "lens": {"softness": 0.3, "split": 0.8, "vignette": 0.15},
+  "tone": {"contrast": 0.05, "roll_off": 0.35},
+  "grain": {"amount": 0.007},
+  "clean": {"deband": 1}
+}

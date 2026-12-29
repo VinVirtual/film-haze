@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# Uses the skill's own Python if check_env.sh or you made one, else python3.
+set -euo pipefail
+here="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+py="${FILM_HAZE_PYTHON:-}"
+if [ -z "$py" ]; then
+  if [ -x "$here/.venv/bin/python" ]; then py="$here/.venv/bin/python"; else py=python3; fi
+fi
+if [ "${1:-}" = check ]; then exec "$here/check_env.sh"; fi
+exec "$py" "$here/engine/main.py" "$@"

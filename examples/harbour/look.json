@@ -1,0 +1,10 @@
+{
+  "name": "harbour",
+  "about": "Dawn haze for the harbour example: clear quay, layered hills, sun behind the bridge.",
+  "base": "morning-mist",
+  "haze": { "reach": 1.7, "start": 25, "wavelength": 0.5 },
+  "height": { "amount": 0.7, "falloff": 260 },
+  "light": { "amount": 0.7, "colour": "#ffc98f" },
+  "glow": { "amount": 0.75, "threshold": 0.5 },
+  "tone": { "exposure": 0.1, "contrast": 0.14, "saturation": 1.0 }
+}

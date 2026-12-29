@@ -1,0 +1,13 @@
+{
+  "name": "golden-hour",
+  "about": "Low warm sun with strong glow round it.",
+  "haze": {"strength": 1, "reach": 1.0, "wavelength": 0.7},
+  "height": {"amount": 0.35},
+  "light": {"amount": 0.75, "colour": "#ffb765", "spread": 0.68},
+  "sky": {"amount": 0.7, "horizon": 11},
+  "glow": {"amount": 0.8, "threshold": 0.55, "size": 0.045, "tint": "#ffe3bd"},
+  "lens": {"softness": 0.4, "split": 1.2, "vignette": 0.3},
+  "tone": {"exposure": 0.1, "saturation": 1.05, "lift": 0.01, "roll_off": 0.6},
+  "grain": {"amount": 0.01},
+  "clean": {"deband": 1}
+}
